@@ -55,7 +55,7 @@ The hero appears in the library and, after talking to the Director, goes inside 
 1. The main problem was persistent objects without protection against duplicates: on every level reload a new copy appeared, and input subscriptions were not disabled, which caused errors. In the reworked version, the player's progress (stats and skills) is kept in a single instance, and the inventory is recreated on every level.
 2. Tight coupling between components: static events, object searches, tags and scene names written directly in the code.
 3. Stat bonuses are applied and removed by adding and subtracting. It would be more reliable to store temporary modifiers separately and calculate the final value on the fly.
-4. Due to lack of time, item drops from enemies (which is why the inventory is barely used in the game) and linking skills to monster types were not implemented. By design, the player was meant to receive the upgrade of the enemy that killed them, while the demo offers cards from a shared set.
+4. Due to lack of time, item drops from enemies and linking skills to monster types were not implemented (which is why the inventory is barely used in the game). By design, the player was meant to receive the upgrade of the enemy that killed them, while the demo offers cards from a shared set.
 
 ## Assets and credits
 
